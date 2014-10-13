@@ -1,0 +1,29 @@
+## Adding/removing/checking a class
+
+```js
+var target = $l('#element');
+
+$l.css.addClass(target, 'hide');
+console.log($l.css.hasClass(target, 'hide')); // returns true
+
+$l.css.removeClass(target, 'hide');
+console.log($l.css.hasClass(target, 'hide')); // returns false
+```
+
+## Toggle a class
+
+Usage: **$l.css.toggle(_element_, _className_)**
+
+```js
+var target = $l('#element');
+$l.css.toggle(target, 'hide');
+```
+
+## Setting/getting CSS attributes
+
+```js
+var target = $l('#element');
+
+$l.css.setProperty(target, 'text-align', 'center');
+console.log($l.css.getProperty(target, 'text-align')); // prints center
+```
