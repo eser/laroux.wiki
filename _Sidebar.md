@@ -1,4 +1,5 @@
 [Home](.)
+* [Ajax](ajax)
 * [Anim](anim)
 * [Cookies](cookies)
 * [DOM](dom)
