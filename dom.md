@@ -70,6 +70,8 @@ document.body.insertBefore(fragment, document.body.firstChild);
 
 or
 
+Usage: **$l.dom.insert(_element_, _position_, _content_)**
+
 ```js
 $l.dom.insert(
     document.body.firstChild,
@@ -89,4 +91,23 @@ var element = $l.dom.createElement(
     'test'
 );
 $l('body').appendChild(element);
+```
+
+## Various Methods
+
+```js
+var target = $l('#content');
+
+// clear all children and content inside the target
+$l.dom.clear(target);
+
+// insert new content
+$l.dom.append(target, '<em>second</em>');
+$l.dom.prepend(target, 'first');
+
+// replace created content
+$l.dom.replace(target, '<div>fresh start</div>');
+
+// clone first child
+$l.dom.clone(target.firstChild, $l.dom.cloneAppend);
 ```
