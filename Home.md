@@ -2,7 +2,7 @@
 
 ## Components
 * Ajax
-* Anim
+* [Anim](anim)
 * Cookies
 * CSS
 * Date
