@@ -6,3 +6,4 @@
 * [Date](date)
 * [DOM](dom)
 * [Events](events)
+* [Forms](forms)
