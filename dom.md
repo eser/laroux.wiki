@@ -1,5 +1,3 @@
-# DOM
-
 ## Getting an element
 
 Usage: **$l(_selector_)**
@@ -64,7 +62,9 @@ $l.dom.setEvent(
 Usage: **$l.dom.create(_html_)**
 
 ```js
-var fragment = $l.dom.create('<div class="test"><strong>bold</strong> content</div>');
+var fragment = $l.dom.create(
+    '<div class="test"><strong>bold</strong> content</div>'
+);
 document.body.insertBefore(fragment, document.body.firstChild);
 ```
 
@@ -83,6 +83,10 @@ $l.dom.insert(
 Usage: **$l.dom.createElement(_element_, _attributes_, _children_)**
 
 ```js
-var element = $l.dom.createElement('DIV', { 'class': 'pull-right' }, 'test');
+var element = $l.dom.createElement(
+    'DIV',
+    { 'class': 'pull-right' },
+    'test'
+);
 $l('body').appendChild(element);
 ```
