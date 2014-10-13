@@ -13,7 +13,8 @@ Usage: **$l.form.serializeFormData(_formobj_)**
 
 ```js
 var element = $l('#form');
-console.log($l.form.serializeFormData(element)); // returns FormData object
+// returns FormData object
+console.log($l.form.serializeFormData(element));
 ```
 
 or
@@ -22,7 +23,8 @@ Usage: **$l.form.serialize(_formobj_)**
 
 ```js
 var element = $l('#form');
-console.log($l.form.serialize(element)); // returns { name: 'eser', surname: 'ozvataf' }
+// returns { name: 'eser', surname: 'ozvataf' }
+console.log($l.form.serialize(element));
 ```
 
 ## Deserializing a form
