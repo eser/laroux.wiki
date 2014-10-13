@@ -7,3 +7,4 @@
 * [DOM](dom)
 * [Events](events)
 * [Forms](forms)
+* [Helpers](helpers)
