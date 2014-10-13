@@ -14,10 +14,12 @@
 * [UI](ui)
 
 ## Undocumented Components
-* [MVC](mvc)
 * [Storage](storage)
 * [Templates](templates)
 * [Triggers](triggers)
+
+## Incomplete Components
+* MVC
 
 ## Sample Usage
 
