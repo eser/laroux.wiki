@@ -48,11 +48,21 @@ Usage: **$l.dom.setEvent(_element_, _eventname_, _fnc_)**
 
 ```js
 $l.dom.setEvent(
-    $l('#btn-submit'),
+    $l('#btn-submit'), // single element
     'click',
     function(event, element) {
         console.log(event);
-        return false;
+        return false; // override event
+    }
+);
+
+$l.dom.setEvent(
+    $l(['.confirm-action']), // array of elements
+    'click',
+    function(event, element) {
+        if (!confirm('Are you sure to do it?')) {
+            return false; // cancel event
+        }
     }
 );
 ```
