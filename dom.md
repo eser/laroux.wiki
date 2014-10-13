@@ -9,7 +9,7 @@ var textUsername = $l('#username');
 console.log(textUsername);
 ```
 
-prints: `<input id=​"username" class="input" type="text" name="username" />`
+prints: `<input id=​"username" class="inp" type="text" name="username" />`
 
 ## Getting array of elements
 
@@ -57,4 +57,32 @@ $l.dom.setEvent(
         return false;
     }
 );
+```
+
+## Creating new elements with HTML
+
+Usage: **$l.dom.create(_html_)**
+
+```js
+var fragment = $l.dom.create('<div class="test"><strong>bold</strong> content</div>');
+document.body.insertBefore(fragment, document.body.firstChild);
+```
+
+or
+
+```js
+$l.dom.insert(
+    document.body.firstChild,
+    'beforeBegin', // beforeEnd, afterBegin, afterEnd
+    '<div class="test"><strong>bold</strong> content</div>'
+);
+```
+
+## Creating new elements with method parameters
+
+Usage: **$l.dom.createElement(_element_, _attributes_, _children_)**
+
+```js
+var element = $l.dom.createElement('DIV', { 'class': 'pull-right' }, 'test');
+$l('body').appendChild(element);
 ```
