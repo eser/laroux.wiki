@@ -18,3 +18,24 @@
 * [Storage](storage)
 * [Templates](templates)
 * [Triggers](triggers)
+
+## Sample Usage
+
+```js
+
+$l.ready(function() {
+    var buttons = $l(['.confirm-action']);
+
+    $l.css.setProperty(buttons, 'background-color', 'crimson');
+    $l.dom.setEvent(
+        buttons,
+        'click',
+        function(event, element) {
+            if (!confirm('Are you sure to do it?')) {
+                return false; // cancel event
+            }
+        }
+    );
+});
+
+```
