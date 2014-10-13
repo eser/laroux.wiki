@@ -36,49 +36,63 @@ console.log($l.helpers.buildFormData(serialized));
 
 Usage: **$l.helpers.camelCase(_value_)**
 
+```js
 // prints 'textAlign'
 console.log($l.helpers.camelCase('text-align'));
+```
 
 ## Encoding special characters
 
 Usage: **$l.helpers.quoteAttr(_value_)**
 
+```js
 // prints '&lt;br clear=&quot;all&quot; /&gt;'
 console.log($l.helpers.quoteAttr('<br clear="all" />'));
+```
 
 ## Generating random value
 
 Usage: **$l.helpers.random(_min_, _max_)**
 
+```js
 // prints a random number between 1 and 5
 console.log($l.helpers.random(1, 5));
+```
 
 ## Getting values from a single column
 
 Usage: **$l.helpers.column(_obj_, _key_)**
 
+```js
 var arr = [{id: 1, count: 5}, {id: 2, count: 12}];
 // prints '[5, 12]'
 console.log($l.helpers.column(arr, 'count'));
+```
 
 ## Shuffling array values
 
 Usage: **$l.helpers.shuffle(_obj_)**
 
+```js
 var arr = [1, 2, 3, 4, 5];
 // prints '[3, 1, 2, 5, 4]'
 console.log($l.helpers.shuffle(arr));
+```
 
 ## Merging two arrays
 
 Usage: **$l.helpers.merge(_obj1_, _obj2_)**
 
+```js
 // prints '{id: 1, name: 'eser', count: 5}'
 console.log($l.helpers.merge({id: 1}, {name: 'eser', count: 5}));
+```
 
 ## Getting count of elements
 
 Usage: **$l.helpers.getLength(_obj_)**
 
+```js
 // prints '3'
 console.log($l.helpers.getLength({id: 1, name: 'eser', count: 5}));
+```
