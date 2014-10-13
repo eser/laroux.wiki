@@ -31,7 +31,7 @@ console.log(textboxes);
 
 prints: `[ <input id=​"username" class="inp" type="text" name="username" />, <input id=​"password" class="inp" type="password" name="password" /> ]`
 
-## Checks <html> classes
+## Checks classes of document element
 
 Usage: **$l.dom.docprop(_classname_)**
 
@@ -80,7 +80,7 @@ $l.dom.insert(
 );
 ```
 
-## Creating new elements with method parameters
+## Creating new elements with parameters
 
 Usage: **$l.dom.createElement(_element_, _attributes_, _children_)**
 
