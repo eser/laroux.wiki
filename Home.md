@@ -10,10 +10,10 @@
 * [Events](events)
 * [Forms](forms)
 * [Helpers](helpers)
+* [Stack](stack)
 
 ## Undocumented Components
 * [MVC](mvc)
-* [Stack](stack)
 * [Storage](storage)
 * [Templates](templates)
 * [Triggers](triggers)
