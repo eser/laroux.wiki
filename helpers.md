@@ -1,0 +1,84 @@
+## Gets an unique id
+
+Usage: **$l.helpers.getUniqueId()**
+
+```js
+console.log($l.helpers.getUniqueId()); // prints 'uid-1'
+console.log($l.helpers.getUniqueId()); // prints 'uid-2'
+```
+
+## Generating query string
+
+Usage: **$l.helpers.buildQueryString(_values_, _rfc3986_)**
+
+```js
+var element = $l('#form');
+var serialized = $l.form.serialize(element);
+
+// prints name=eser&surname=ozvataf&title=software%20designer
+console.log($l.helpers.buildQueryString(serialized));
+```
+
+## Generating FormData object
+
+Usage: **$l.helpers.buildFormData(_values_)**
+
+```js
+var element = $l('#form');
+var serialized = $l.form.serialize(element);
+
+serialized.remember = '1';
+// prints FormData object
+console.log($l.helpers.buildFormData(serialized));
+```
+
+## Transform string into camel case
+
+Usage: **$l.helpers.camelCase(_value_)**
+
+// prints 'textAlign'
+console.log($l.helpers.camelCase('text-align'));
+
+## Encoding special characters
+
+Usage: **$l.helpers.quoteAttr(_value_)**
+
+// prints '&lt;br clear=&quot;all&quot; /&gt;'
+console.log($l.helpers.quoteAttr('<br clear="all" />'));
+
+## Generating random value
+
+Usage: **$l.helpers.random(_min_, _max_)**
+
+// prints a random number between 1 and 5
+console.log($l.helpers.random(1, 5));
+
+## Getting values from a single column
+
+Usage: **$l.helpers.column(_obj_, _key_)**
+
+var arr = [{id: 1, count: 5}, {id: 2, count: 12}];
+// prints '[5, 12]'
+console.log($l.helpers.column(arr, 'count'));
+
+## Shuffling array values
+
+Usage: **$l.helpers.shuffle(_obj_)**
+
+var arr = [1, 2, 3, 4, 5];
+// prints '[3, 1, 2, 5, 4]'
+console.log($l.helpers.shuffle(arr));
+
+## Merging two arrays
+
+Usage: **$l.helpers.merge(_obj1_, _obj2_)**
+
+// prints '{id: 1, name: 'eser', count: 5}'
+console.log($l.helpers.merge({id: 1}, {name: 'eser', count: 5}));
+
+## Getting count of elements
+
+Usage: **$l.helpers.getLength(_obj_)**
+
+// prints '3'
+console.log($l.helpers.getLength({id: 1, name: 'eser', count: 5}));
