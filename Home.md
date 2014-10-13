@@ -9,9 +9,9 @@
 * [DOM](dom)
 * [Events](events)
 * [Forms](forms)
+* [Helpers](helpers)
 
 ## Undocumented Components
-* [Helpers](helpers)
 * [MVC](mvc)
 * [Stack](stack)
 * [Storage](storage)
