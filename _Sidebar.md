@@ -1,6 +1,5 @@
 [Home](.)
 * [Ajax](ajax)
-* [Anim](anim)
 * [Cookies](cookies)
 * [CSS](css)
 * [Date](date)
