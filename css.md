@@ -27,3 +27,11 @@ var target = $l('#element');
 $l.css.setProperty(target, 'text-align', 'center');
 console.log($l.css.getProperty(target, 'text-align')); // prints center
 ```
+
+## Setting a CSS transition
+
+```js
+var target = $l('#element');
+
+$l.css.transition(target, { 'color': 'red' });
+```
