@@ -14,7 +14,6 @@
 * [UI](ui)
 
 ## Undocumented Components
-* [Storage](storage)
 * [Templates](templates)
 * [Triggers](triggers)
 
