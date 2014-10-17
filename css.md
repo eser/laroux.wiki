@@ -33,7 +33,10 @@ console.log($l.css.getProperty(target, 'text-align')); // prints center
 ```js
 var target = $l('#element');
 
+// first sample
 $l.css.transition(target, { 'color': 'red' });
+
+// second sample
 $l.css.transition(
     $l('body'),
     { 'background-color': [ 'silver', '5s ease' ], 'font-size': '25px' }
