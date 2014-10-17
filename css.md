@@ -30,6 +30,8 @@ console.log($l.css.getProperty(target, 'text-align')); // prints center
 
 ## Setting a CSS transition
 
+Usage: **$l.css.transition(_element_, _properties_)**
+
 ```js
 var target = $l('#element');
 
