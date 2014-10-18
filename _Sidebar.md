@@ -9,5 +9,6 @@
 * [Helpers](helpers)
 * [Stack](stack)
 * [Templates](templates)
+* [Timers](timers)
 * [Triggers](triggers)
 * [UI](ui)
