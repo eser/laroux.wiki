@@ -1,4 +1,7 @@
-In triggers, methods are just triggered once when `ontrigger` called with same condition. If there are multiple conditions, it will wait another conditions to be called before executing registered function. See [Events](events) if you're looking for permanent event registration.
+In triggers, methods are just triggered once when `ontrigger` called with same condition. If there are multiple conditions, it will wait another conditions to be called before executing registered function.
+
+See [Events](events) if you're looking for permanent event registration.
+
 
 ## Setting triggers
 
