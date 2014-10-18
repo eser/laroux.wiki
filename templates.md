@@ -6,7 +6,7 @@ Usage: **$l.templates = _object_;**
 $l.templates.engine = Hogan;
 ```
 
-## Loading a template from DOM
+## Loading a template from DOM element
 
 Usage: **$l.templates.load(_element_[, _options_])**
 
@@ -21,7 +21,7 @@ console.log(template.render({ 'name': 'Eser' });
 reads `#template-source`'s contents and returns the object created by template engine,
 by calling its render method, console prints: `Hello Eser`
 
-## Rendering a template from DOM
+## Rendering a template from DOM element
 
 Usage: **$l.templates.apply(_element_, _model_[, _options_])**
 
