@@ -1,3 +1,6 @@
+Events always calls registered functions whenever `invoke` method called with same event name.
+
+
 ## Subscribing to an event
 
 Usage: **$l.events.add(_event_, _fnc_)**
