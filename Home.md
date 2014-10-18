@@ -10,11 +10,11 @@
 * [Forms](forms)
 * [Helpers](helpers)
 * [Stack](stack)
+* [Templates](templates)
 * [Triggers](triggers)
 * [UI](ui)
 
-## Undocumented Components
-* [Templates](templates)
+## Incomplete Components
 * MVC
 
 ## Sample Usage
