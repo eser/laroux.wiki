@@ -15,3 +15,23 @@ $l.triggers.ontrigger('condition1');
 ```
 
 prints: `test`
+
+## Multiple triggers
+
+```js
+$l.triggers.set(
+    [ 'condition1', 'condition2' ],
+    function() { console.log('test1'); }
+);
+$l.triggers.set(
+    'condition2',
+    function() { console.log('test2'); }
+);
+
+$l.triggers.ontrigger('condition1');
+// prints nothing
+$l.triggers.ontrigger('condition2');
+// prints test1
+// prints test2
+
+```
