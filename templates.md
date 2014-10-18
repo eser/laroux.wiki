@@ -1,3 +1,6 @@
+Templates is a container which consists of external template engine such as Hogan, Mustache, Handlebars, etc. It simply behaves as a proxy that enhances inner template engine with some helper methods.
+
+
 ## Setting the template engine
 
 Usage: **$l.templates = _object_;**
