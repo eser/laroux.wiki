@@ -24,7 +24,13 @@ $l.css.toggle(target, 'hide');
 ```js
 var target = $l('#element');
 
+// setting property, first sample
 $l.css.setProperty(target, 'text-align', 'center');
+
+// setting property, second sample
+$l.css.setProperty(target, { 'font-size': '50px', 'color': 'red' });
+
+// getting property
 console.log($l.css.getProperty(target, 'text-align')); // prints center
 ```
 
