@@ -1,3 +1,5 @@
+In triggers, methods are just triggered once when `ontrigger` called with same condition. If there are multiple conditions, it will wait another conditions to be called before executing registered function.
+
 ## Setting triggers
 
 Usage: **$l.triggers.set(_condition_, _callback_[, _state_])**
