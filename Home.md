@@ -38,3 +38,20 @@ $l.ready(function() {
 });
 
 ```
+
+
+## Extension Sample
+
+```js
+
+$l.extend({
+
+    'test': function() { console.log('tested') }
+
+});
+
+alert($l.test());
+
+```
+
+prints `tested`
