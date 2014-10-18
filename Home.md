@@ -15,8 +15,6 @@
 
 ## Undocumented Components
 * [Templates](templates)
-
-## Incomplete Components
 * MVC
 
 ## Sample Usage
