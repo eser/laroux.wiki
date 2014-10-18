@@ -1,6 +1,17 @@
 Events always calls registered functions whenever `invoke` method called with same event name.
 
 
+## Document Ready Event
+
+Usage: **$l.ready(_fnc_)**
+
+```js
+$l.ready(function() {
+    console.log('document loaded.');
+});
+```
+
+
 ## Subscribing to an event
 
 Usage: **$l.events.add(_event_, _fnc_)**
@@ -11,6 +22,7 @@ $l.events.add(
     function() { console.log('tested'); }
 );
 ```
+
 
 ## Invoking an event
 
