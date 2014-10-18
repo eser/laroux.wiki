@@ -1,3 +1,6 @@
+Stack is a simple collection object allows basic add/remove operations for key-value based data.
+
+
 ## Constructing a stack object
 
 Usage: **new $l.stack()**
