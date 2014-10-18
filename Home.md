@@ -50,7 +50,7 @@ $l.extend({
 
 });
 
-alert($l.test());
+console.log($l.test());
 
 ```
 
