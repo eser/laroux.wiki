@@ -8,4 +8,5 @@
 * [Forms](forms)
 * [Helpers](helpers)
 * [Stack](stack)
+* [Triggers](triggers)
 * [UI](ui)
