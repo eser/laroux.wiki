@@ -41,6 +41,15 @@ Usage: **$l.helpers.camelCase(_value_)**
 console.log($l.helpers.camelCase('text-align'));
 ```
 
+## Transform string back from camel case
+
+Usage: **$l.helpers.antiCamelCase(_value_)**
+
+```js
+// prints 'text-align'
+console.log($l.helpers.antiCamelCase('textAlign'));
+```
+
 ## Encoding special characters
 
 Usage: **$l.helpers.quoteAttr(_value_)**
