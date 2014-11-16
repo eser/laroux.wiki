@@ -28,7 +28,7 @@ $l.ready(function() {
 ```
 
 ```js
-function deneme($scope) {
+function test($scope) {
     $scope.name = $scope.name.toUpperCase();
 }
 
