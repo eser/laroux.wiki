@@ -10,7 +10,7 @@
 
 ```js
 $l.ready(function() {
-    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'darkorange' };
+    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'orange' };
 
     $l.mvc.init();
     $l.mvc.bind('test', myModel);
@@ -33,7 +33,7 @@ function deneme($scope) {
 }
 
 $l.ready(function() {
-    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'darkorange' };
+    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'orange' };
 
     $l.mvc.init();
     $l.mvc.bind('test', myModel);
