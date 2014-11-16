@@ -20,12 +20,13 @@ $l.ajax.get(
 
 ## Making a POST request
 
-Usage: **$l.ajax.post(_path_, _values_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.post(_path_, _values_, _postdatatype_, _successfnc_, _errorfnc_)**
 
 ```js
 $l.ajax.post(
     '/ajax-request-url',
-    null,
+    { username: 'me', password: 'xxx', rememberme: true },
+    'form',
     function(response) {
         console.log(response);
     }
@@ -42,7 +43,7 @@ $l.ajax.makeRequest({
     url:          '/ajax-request-url',
     datatype:     'json',
     postdata:     { username: 'me', password: 'xxx', rememberme: true },
-    postdatatype: 'json',
+    postdatatype: 'form',
     headers:      { 'X-Requested-With': 'XMLHttpRequest' },
     success:      function(response) {
                       console.log(response);
