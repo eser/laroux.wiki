@@ -1,7 +1,6 @@
 [Home](.)
 * [Ajax](ajax)
 * [Anim](anim)
-* [Cookies](cookies)
 * [CSS](css)
 * [Date](date)
 * [DOM](dom)
@@ -13,3 +12,4 @@
 * [Timers](timers)
 * [Triggers](triggers)
 * [UI](ui)
+* [Vars](vars)
