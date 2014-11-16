@@ -9,15 +9,13 @@
 * [Events](events)
 * [Forms](forms)
 * [Helpers](helpers)
+* [MVC](mvc)
 * [Stack](stack)
 * [Templates](templates)
 * [Timers](timers)
 * [Triggers](triggers)
 * [UI](ui)
 * [Vars](vars)
-
-## Incomplete Components
-* MVC
 
 ## Sample Usage
 
