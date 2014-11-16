@@ -9,9 +9,21 @@ $l.ajax.corsDefault = true;
 Usage: **$l.ajax.get(_path_, _values_, _successfnc_, _errorfnc_)**
 
 ```js
+// url: /listUsers 
 $l.ajax.get(
-    '/ajax-request-url',
+    '/listUsers',
     null,
+    function(response) {
+        console.log(response);
+    }
+);
+```
+
+```js
+// url: /getUser?userId=5&allDetails=true
+$l.ajax.get(
+    '/getUser',
+    { userId: 5, allDetails: true },
     function(response) {
         console.log(response);
     }
@@ -20,22 +32,65 @@ $l.ajax.get(
 
 ## Making a POST request
 
-Usage: **$l.ajax.post(_path_, _values_, _postdatatype_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.post(_path_, _values_, _successfnc_, _errorfnc_)**
 
 ```js
 $l.ajax.post(
-    '/ajax-request-url',
+    '/login',
     { username: 'me', password: 'xxx', rememberme: true },
-    'form',
     function(response) {
         console.log(response);
     }
 );
 ```
 
+## Making a POST request with FormData
+
+Usage: **$l.ajax.post(_path_, _values_, _successfnc_, _errorfnc_)**
+
+```js
+var formData = new FormData();
+formData.append('fullname', 'Laroux Blackmore');
+formData.append('profilepicture', fileInputElement.files[0]);
+
+$l.ajax.post(
+    '/updateProfile',
+    formData,
+    function(response) {
+        console.log(response);
+    }
+);
+```
+
+## Executing a Remote Script
+
+Usage: **$l.ajax.getScript(_path_, _values_, _successfnc_, _errorfnc_)**
+
+```js
+$l.ajax.getScript(
+    'http://www.foo.com/bar.js'
+);
+```
+
+## JSONP
+
+Usage: **$l.ajax.getJsonP(_path_, _values_, _method_, _successfnc_, _errorfnc_)**
+
+```js
+function getMemberData(data) {
+    console.log(data);
+}
+
+$l.ajax.getJsonP(
+    'http://www.foo.com/bar.jsonp',
+    { memberId: 5 },
+    'getMemberData'
+);
+```
+
 ## Making detailed requests
 
-Usage: **$l.ajax.makeRequest({type: _type_, url: _url_, datatype: _datatype_, getdata: _getdata_, postdata: _postdata_, postdatatype: _postdatatype_, header: _headers_, success: _success_, error: _error_, cors: _cors_})**
+Usage: **$l.ajax.makeRequest({type: _type_, url: _url_, datatype: _datatype_, getdata: _getdata_, postdata: _postdata_, postdatatype: _postdatatype_, header: _headers_, success: _success_, error: _error_, cors: _cors_, jsonp: _jsonp_})**
 
 ```js
 $l.ajax.makeRequest({
@@ -44,6 +99,7 @@ $l.ajax.makeRequest({
     datatype:     'json',
     postdata:     { username: 'me', password: 'xxx', rememberme: true },
     postdatatype: 'form',
+    cors:         true,
     headers:      { 'X-Requested-With': 'XMLHttpRequest' },
     success:      function(response) {
                       console.log(response);
