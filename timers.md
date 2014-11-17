@@ -1,6 +1,6 @@
 ## Setting a timer
 
-Usage: **$l.timers.set({ 'id': id, 'timeout': timeout, 'reset': reset, 'ontick': fnc, state: state })**
+Usage: **$l.timers.set({ id: _id_, timeout: _timeout_, reset: _reset_, ontick: _fnc_, state: _state_ })**
 
 ```js
 $l.timers.set({
