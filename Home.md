@@ -57,3 +57,31 @@ console.log($l.test());
 ```
 
 prints `tested`
+
+## Each
+
+```js
+
+$l.each({a: 1, b: 2}, function(i, item) { console.log(i + ' -> ' + item); });
+
+```
+
+prints
+```
+a -> 1
+b -> 2
+```
+
+## Map
+
+```js
+
+$l.map({a: 1, b: 2}, function(i, item) { console.log(i + ' -> ' + item); });
+
+```
+
+prints
+```
+a -> 1
+b -> 2
+```
