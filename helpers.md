@@ -105,3 +105,21 @@ Usage: **$l.helpers.getLength(_obj_)**
 // prints '3'
 console.log($l.helpers.getLength({id: 1, name: 'eser', count: 5}));
 ```
+
+## Getting elements with dot notation
+
+Usage: **$l.helpers.getElement(_obj_, _key_[, _defaultValue_, _delimiter_])**
+
+```js
+// prints '1'
+console.log($l.helpers.getElement({id: 1, child: { a: 1, b: 2 }}, 'child.a'));
+```
+
+## Getting keys for dot notation
+
+Usage: **$l.helpers.getKeysRecursive(_obj_[, _delimiter_, _prefix_, _keys_])**
+
+```js
+// prints '["id", "child", "child.a", "child.b"]'
+console.log($l.helpers.getKeysRecursive({id: 1, child: { a: 1, b: 2 }}));
+```
