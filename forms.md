@@ -1,6 +1,6 @@
 ## Enabling/Disabling a form
 
-Usage: **$l.form.toggleFormEditing(_formobj_, _value_)**
+Usage: **$l.form.toggleFormEditing(_formobj_[, _value_])**
 
 ```js
 var element = $l('#form');
