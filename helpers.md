@@ -9,7 +9,7 @@ console.log($l.helpers.getUniqueId()); // prints 'uid-2'
 
 ## Generating query string
 
-Usage: **$l.helpers.buildQueryString(_values_, _rfc3986_)**
+Usage: **$l.helpers.buildQueryString(_values_[, _rfc3986_])**
 
 ```js
 var element = $l('#form');
