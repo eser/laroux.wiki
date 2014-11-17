@@ -8,7 +8,7 @@ $l.vars.setCookie('foo', 'bar');
 
 ## Getting a cookie
 
-Usage: **$l.vars.getCookie(_name_, _defaultValue_)**
+Usage: **$l.vars.getCookie(_name_[, _defaultValue_])**
 
 ```js
 console.log($l.vars.getCookie('foo'));
@@ -34,7 +34,7 @@ $l.vars.setLocal('foo', { bar: true });
 
 ## Getting an object from local storage
 
-Usage: **$l.vars.getLocal(_name_, _defaultValue_)**
+Usage: **$l.vars.getLocal(_name_[, _defaultValue_])**
 
 ```js
 console.log($l.vars.getLocal('foo'));
@@ -60,7 +60,7 @@ $l.vars.setSession('foo', { bar: true });
 
 ## Getting an object from session storage
 
-Usage: **$l.vars.getSession(_name_, _defaultValue_)**
+Usage: **$l.vars.getSession(_name_[, _defaultValue_])**
 
 ```js
 console.log($l.vars.getSession('foo'));
