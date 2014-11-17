@@ -62,7 +62,10 @@ prints `tested`
 
 ```js
 
-$l.each({a: 1, b: 2}, function(i, item) { console.log(i + ' -> ' + item); });
+$l.each(
+    {a: 1, b: 2},
+    function(i, item) { console.log(i + ' -> ' + item); }
+);
 
 ```
 
@@ -76,7 +79,10 @@ b -> 2
 
 ```js
 
-$l.map({a: 1, b: 2}, function(i, item) { console.log(i + ' -> ' + item); });
+$l.map(
+    {a: 1, b: 2},
+    function(i, item) { console.log(i + ' -> ' + item); }
+);
 
 ```
 
