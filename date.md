@@ -1,6 +1,6 @@
 ## Human-readable time span
 
-Usage: **$l.date.parseEpoch(_timespan_, _limitWithWeeks_)**
+Usage: **$l.date.parseEpoch(_timespan_[, _limitWithWeeks_])**
 
 ```js
 console.log($l.date.parseEpoch(5000)); // returns '5 seconds'
@@ -8,7 +8,7 @@ console.log($l.date.parseEpoch(5000)); // returns '5 seconds'
 
 ## Short Date
 
-Usage: **$l.date.getDateString(_date_, _monthNames_)**
+Usage: **$l.date.getDateString(_date_[, _monthNames_])**
 
 ```js
 console.log($l.date.getDateString(new Date())); // returns 'now'
@@ -29,7 +29,7 @@ console.log($l.date.getDateString(someday, true)); // returns '01 Feb 2010'
 
 ## Long Date
 
-Usage: **$l.date.getLongDateString(_date_, _monthNames_, _includeTime_)**
+Usage: **$l.date.getLongDateString(_date_[, _monthNames_, _includeTime_])**
 
 ```js
 var now = new Date(); 
