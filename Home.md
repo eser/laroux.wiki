@@ -80,14 +80,10 @@ b -> 2
 ```js
 
 $l.map(
-    {a: 1, b: 2},
-    function(i, item) { console.log(i + ' -> ' + item); }
+    {a: 1, b: 2, c: 3},
+    function(i, item) { if (item >= 2) { return i; } }
 );
 
 ```
 
-prints
-```
-a -> 1
-b -> 2
-```
+returns `["b", "c"]`
