@@ -52,7 +52,7 @@ $l.extend({
 
 });
 
-console.log($l.test());
+$l.test();
 
 ```
 
