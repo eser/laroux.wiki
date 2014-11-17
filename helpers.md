@@ -112,7 +112,7 @@ Usage: **$l.helpers.getElement(_obj_, _key_[, _defaultValue_, _delimiter_])**
 
 ```js
 // prints '1'
-console.log($l.helpers.getElement({id: 1, child: { a: 1, b: 2 }}, 'child.a'));
+console.log($l.helpers.getElement({id: 1, child: { a: 1 }}, 'child.a'));
 ```
 
 ## Getting keys for dot notation
