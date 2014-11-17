@@ -48,7 +48,7 @@ $l.ready(function() {
 
 $l.extend({
 
-    'test': function() { console.log('tested') }
+    'test': function() { console.log('tested'); }
 
 });
 
