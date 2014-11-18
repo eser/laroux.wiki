@@ -14,7 +14,7 @@ stack.addRange({count: 15, name: 'eser'});
 console.log(stack.keys());
 ```
 
-## Get an object from stack
+## Getting an object from stack
 
 Usage: **stack.get(_key_[, _defaultValue_])**
 
@@ -23,7 +23,7 @@ Usage: **stack.get(_key_[, _defaultValue_])**
 console.log(stack.get('name'));
 ```
 
-## Get a bunch of objects from stack
+## Getting a bunch of objects from stack
 
 Usage: **stack.getRange(_keys_)**
 
@@ -41,7 +41,7 @@ Usage: **stack.length()**
 console.log(stack.length());
 ```
 
-## Checks if stack has a key
+## Checking if stack has a key
 
 Usage: **stack.exists(_key_)**
 
@@ -50,7 +50,7 @@ Usage: **stack.exists(_key_)**
 console.log(stack.exists('name'));
 ```
 
-## Removes an object from stack
+## Removing an object from stack
 
 Usage: **stack.remove(_key_)**
 
@@ -58,7 +58,7 @@ Usage: **stack.remove(_key_)**
 stack.remove('name');
 ```
 
-## Removes all objects from stack
+## Removing all objects from stack
 
 Usage: **stack.clear()**
 
