@@ -1,4 +1,16 @@
+## Initialization
+
+Usage: **$l.mvc.init()**
+
+```js
+$l.ready(function() {
+    $l.mvc.init();
+});
+```
+
 ## Basic Binding
+
+Usage: **$l.mvc.bind(_app_, _model_[, _controller_])**
 
 ```html
 <div lr-app="test">
@@ -18,6 +30,8 @@ $l.ready(function() {
 ```
 
 ## Binding with controller
+
+Usage: **$l.mvc.bind(_app_, _model_[, _controller_])**
 
 ```html
 <div lr-app="test">
