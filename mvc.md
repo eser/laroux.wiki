@@ -42,8 +42,8 @@ Usage: **$l.mvc.bind(_app_, _model_[, _controller_])**
 ```
 
 ```js
-function test($scope) {
-    $scope.name = $scope.name.toUpperCase();
+function test($model) {
+    $model.name = $model.name.toUpperCase();
 }
 
 $l.ready(function() {
