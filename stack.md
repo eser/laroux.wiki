@@ -14,6 +14,24 @@ stack.addRange({count: 15, name: 'eser'});
 console.log(stack.keys());
 ```
 
+## Get an object from stack
+
+Usage: **stack.get(_key_[, _defaultValue_])**
+
+```js
+// prints 'eser'
+console.log(stack.get('name'));
+```
+
+## Get a bunch of objects from stack
+
+Usage: **stack.getRange(_keys_)**
+
+```js
+// prints '{count: 15, name: "eser"}'
+console.log(stack.getRange(['name', 'count']));
+```
+
 ## Getting length of stack
 
 Usage: **stack.length()**
