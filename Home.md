@@ -41,7 +41,6 @@ $l.ready(function() {
 
 ```
 
-
 ## Extension Sample
 
 ```js
@@ -60,6 +59,8 @@ prints `tested`
 
 ## Each
 
+Usage: **$l.each(_obj_, function(_key_, _value_) { ... })**
+
 ```js
 
 $l.each(
@@ -77,11 +78,13 @@ b -> 2
 
 ## Map
 
+Usage: **$l.map(_obj_, function(_value_, _key_) { ... })**
+
 ```js
 
 $l.map(
     {a: 1, b: 2, c: 3},
-    function(i, item) { if (item >= 2) { return i; } }
+    function(item, i) { if (item >= 2) { return i; } }
 );
 
 ```
