@@ -42,6 +42,30 @@ if ($l.dom.docprop('localstorage')) {
 }
 ```
 
+## Setting/getting element attributes
+
+```js
+var target = $l.id('element');
+
+// setting attribute
+$l.dom.attr(target, 'id', 'new-id');
+
+// getting attribute
+console.log($l.dom.attr(target, 'id')); // prints new-id
+```
+
+## Setting/getting element data
+
+```js
+var target = $l.id('element');
+
+// setting data (data-tag attribute on the element)
+$l.dom.data(target, 'tag', 'improvement');
+
+// getting data
+console.log($l.dom.data(target, 'tag')); // prints improvement
+```
+
 ## Setting DOM events
 
 Usage: **$l.dom.setEvent(_element_, _eventname_, _fnc_)**
