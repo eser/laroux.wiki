@@ -1,7 +1,7 @@
 ## Adding/removing/checking a class
 
 ```js
-var target = $l('#element');
+var target = $l('.information'); // all elements which have 'information' class
 
 $l.css.addClass(target, 'hide');
 console.log($l.css.hasClass(target, 'hide')); // returns true
@@ -15,14 +15,14 @@ console.log($l.css.hasClass(target, 'hide')); // returns false
 Usage: **$l.css.toggle(_element_, _className_)**
 
 ```js
-var target = $l('#element');
+var target = $l.id('element'); // the element with id="element" attribute
 $l.css.toggle(target, 'hide');
 ```
 
 ## Setting/getting CSS attributes
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 
 // setting property, first sample
 $l.css.setProperty(target, 'text-align', 'center');
@@ -77,7 +77,7 @@ Available methods;
 Returns value of height without padding, border and margin.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 console.log($l.css.height(target));
 ```
 
@@ -86,7 +86,7 @@ console.log($l.css.height(target));
 Returns the sum of height and padding (bottom and top) value, without border and margin.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 console.log($l.css.innerHeight(target));
 ```
 
@@ -95,7 +95,7 @@ console.log($l.css.innerHeight(target));
 Returns the sum of height, padding (bottom and top) and border (bottom and top) value. Margin (bottom and top) value is optional. Margin use when `includeMargin` equal to `true`.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 
 // without margin values
 console.log($l.css.outerHeight(target));
@@ -109,7 +109,7 @@ console.log($l.css.outerHeight(target, true));
 Returns value of width without padding, border and margin.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 console.log($l.css.width(target));
 ```
 
@@ -118,7 +118,7 @@ console.log($l.css.width(target));
 Returns the sum of width and padding (left and right) value, without border and margin.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 console.log($l.css.innerWidth(target));
 ```
 
@@ -127,7 +127,7 @@ console.log($l.css.innerWidth(target));
 Returns the sum of width , padding (left and right) and border (left and right) value. Margin (left and right) value is optional. Margin use when `includeMargin` equal to `true`.
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 
 // without margin values
 console.log($l.css.outerWidth(target));
