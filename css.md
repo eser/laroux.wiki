@@ -35,15 +35,22 @@ $l.css.setProperty(target, { fontSize: '50px', color: 'red' });
 console.log($l.css.getProperty(target, 'text-align')); // prints center
 ```
 
-## Showing/Hiding an element with CSS transition
+## Showing an element with CSS transitions
 
 Usage: **$l.css.show(_element_)**
-or
-Usage: **$l.css.hide(_element_)**
 
 ```js
 var target = $l.id('element');
 $l.css.show(target);
+```
+
+## Hiding an element with CSS transitions
+
+Usage: **$l.css.hide(_element_)**
+
+```js
+var target = $l.id('element');
+$l.css.hide(target);
 ```
 
 ## Setting a custom CSS transition
