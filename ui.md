@@ -14,3 +14,11 @@ Usage: **$l.ui.loading.init()**
 $l.ui.loading.element = $l('#loading-indicator');
 $l.ui.loading.init();
 ```
+
+## Scroll View
+
+Usage: **$l.ui.scrollView.set(_selector_)**
+
+```js
+$l.ui.scrollView.set('img');
+```
