@@ -48,7 +48,13 @@ $l.css.setProperty(target, 'color', 'red');
 // second sample
 var target2 = document.body;
 $l.css.setTransition(target2, ['background-color 5s ease', 'font-size']);
-$l.css.setProperty(target2, { 'background-color': 'silver', 'font-size': '25px' });
+$l.css.setProperty(
+    target2,
+    {
+        'background-color': 'silver',
+        'font-size': '25px'
+    }
+);
 ```
 
 ## Dimensions
