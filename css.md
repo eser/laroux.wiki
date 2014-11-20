@@ -50,3 +50,82 @@ $l.css.transition(
     { 'background-color': [ 'silver', '5s ease' ], 'font-size': '25px' }
 );
 ```
+
+## Dimensions
+> **Warning!** not supported for inline elements!.
+
+Returns the height and width values of the elements. Do you have any experience about the CSS box model? Please review the following photo;
+
+[[ http://demosthenes.info/assets/svg/box-model.svg | height = 350px ]]
+
+Available methods;
+* [.height(element)](#height)
+* [.innerHeight(element)](#innerheight)
+* [.outerHeight(element, includeMargin)](#outerheight)
+* [.width(element)](#width)
+* [.innerWidth(element)](#innerwidth)
+* [.outerWidth(element, includeMargin)](#outerwidth)
+
+<a name="height"></a>
+### .height(element)
+Returns value of height without padding, border and margin.
+
+```js
+var target = $l('#element');
+console.log($l.css.height(target));
+```
+
+<a name="innerheight"></a>
+### .innerHeight(element)
+Returns the sum of height and padding (bottom and top) value, without border and margin.
+
+```js
+var target = $l('#element');
+console.log($l.css.innerHeight(target));
+```
+
+<a name="outerheight"></a>
+### .outerHeight(element, includeMargin)
+Returns the sum of height, padding (bottom and top) and border (bottom and top) value. Margin (bottom and top) value is optional. Margin use when `includeMargin` equal to `true`.
+
+```js
+var target = $l('#element');
+
+// without margin values
+console.log($l.css.outerHeight(target));
+
+// with bottom and top margin values
+console.log($l.css.outerHeight(target, true));
+```
+
+<a name="width"></a>
+### .width(element)
+Returns value of width without padding, border and margin.
+
+```js
+var target = $l('#element');
+console.log($l.css.width(target));
+```
+
+<a name="innerwidth"></a>
+### .innerWidth(element)
+Returns the sum of width and padding (left and right) value, without border and margin.
+
+```js
+var target = $l('#element');
+console.log($l.css.innerWidth(target));
+```
+
+<a name="outerwidth"></a>
+### .outerWidth(element, includeMargin)
+Returns the sum of width , padding (left and right) and border (left and right) value. Margin (left and right) value is optional. Margin use when `includeMargin` equal to `true`.
+
+```js
+var target = $l('#element');
+
+// without margin values
+console.log($l.css.outerWidth(target));
+
+// with left and right margin values
+console.log($l.css.outerWidth(target, true));
+```
