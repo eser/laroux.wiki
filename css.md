@@ -1,7 +1,8 @@
 ## Adding/removing/checking a class
 
 ```js
-var target = $l('.information'); // all elements which have 'information' class
+// our target is all elements which have 'information' class
+var target = $l('.information');
 
 $l.css.addClass(target, 'hide');
 console.log($l.css.hasClass(target, 'hide')); // returns true
