@@ -1,7 +1,7 @@
 # laroux.js
 
 ## Demos
-See [GitHub Page](https://larukedi.github.io/laroux.js/) for feature demonstrations.
+See [GitHub Page](https://larukedi.github.io/laroux.js/) for feature demonstrations, code snippets library and benchmarks.
 
 ## Components
 * [Ajax](ajax)
