@@ -36,19 +36,19 @@ console.log($l.css.getProperty(target, 'text-align')); // prints center
 
 ## Setting a CSS transition
 
-Usage: **$l.css.transition(_element_, _properties_)**
+Usage: **$l.css.setTransition(_element_, _transition_)**
 
 ```js
-var target = $l('#element');
+var target = $l.id('element');
 
 // first sample
-$l.css.transition(target, { 'color': 'red' });
+$l.css.setTransition(target, 'color');
+$l.css.setProperty(target, 'color', 'red');
 
 // second sample
-$l.css.transition(
-    $l('body'),
-    { 'background-color': [ 'silver', '5s ease' ], 'font-size': '25px' }
-);
+var target2 = document.body;
+$l.css.setTransition(target2, ['background-color 5s ease', 'font-size']);
+$l.css.setProperty(target2, { 'background-color': 'silver', 'font-size': '25px' });
 ```
 
 ## Dimensions
