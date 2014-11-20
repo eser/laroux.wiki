@@ -1,3 +1,14 @@
+## Getting an element by its id
+
+Usage: **$l.id([_elementId_])**
+
+```js
+var myDiv = $l.id('my-div');
+console.log(myDiv);
+```
+
+prints: `<div id=​"my-div"></div>`
+
 ## Getting an element
 
 Usage: **$l(_selector_)**
