@@ -97,6 +97,15 @@ Usage: **$l.helpers.merge(_obj1_, _obj2_)**
 console.log($l.helpers.merge({id: 1}, {name: 'eser', count: 5}));
 ```
 
+## Duplicating an object
+
+Usage: **$l.helpers.duplicate(_obj_)**
+
+```js
+// prints '[5]'
+console.log($l.helpers.duplicate([5]));
+```
+
 ## Getting count of elements
 
 Usage: **$l.helpers.getLength(_obj_)**
