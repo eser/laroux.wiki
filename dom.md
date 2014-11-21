@@ -1,6 +1,6 @@
 ## Getting an element by its id
 
-Usage: **$l.id(_elementId_, _parent_)**
+Usage: **$l.id(_elementId_[, _parent_])**
 
 ```js
 var myDiv = $l.id('my-div');
@@ -22,7 +22,7 @@ prints: `<div id=​"my-div"></div>`
 
 ## Getting an element
 
-Usage: **$l(_selector_, _parent_)**
+Usage: **$l(_selector_[, _parent_])**
 
 ```js
 var textUsername = $l('#username');
@@ -33,7 +33,8 @@ prints: `<input id=​"username" class="inp" type="text" name="username" />`
 
 ## Getting array of elements
 
-Usage: **$l([_selector_], _parent_)**
+Usage: **$l(_selector_[, _parent_])**
+Note: _selector_ argument must be an array
 
 ```js
 var textboxes = $l(['.inp']);
@@ -44,7 +45,7 @@ prints: `[ <input id=​"username" class="inp" type="text" name="username" />, <
 
 ## Getting array of elements by their class
 
-Usage: **$l.dom.selectByClass([_selector_], _parent_)**
+Usage: **$l.dom.selectByClass(_selector_[, _parent_])**
 
 ```js
 var textboxes = $l.dom.selectByClass('inp');
