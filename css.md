@@ -84,12 +84,32 @@ Returns the height and width values of the elements. Do you have any experience 
 [[ http://demosthenes.info/assets/svg/box-model.svg | height = 350px ]]
 
 Available methods;
+* [.top(element)](#top)
+* [.left(element)](#left)
 * [.height(element)](#height)
 * [.innerHeight(element)](#innerheight)
 * [.outerHeight(element, includeMargin)](#outerheight)
 * [.width(element)](#width)
 * [.innerWidth(element)](#innerwidth)
 * [.outerWidth(element, includeMargin)](#outerwidth)
+
+<a name="top"></a>
+### .top(element)
+Returns value of absolute top position.
+
+```js
+var target = $l.id('element');
+console.log($l.css.top(target));
+```
+
+<a name="left"></a>
+### .left(element)
+Returns value of absolute left position.
+
+```js
+var target = $l.id('element');
+console.log($l.css.left(target));
+```
 
 <a name="height"></a>
 ### .height(element)
