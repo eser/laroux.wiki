@@ -34,6 +34,7 @@ prints: `<input id=​"username" class="inp" type="text" name="username" />`
 ## Getting array of elements
 
 Usage: **$l(_selector_[, _parent_])**
+
 Note: _selector_ argument must be an array
 
 ```js
