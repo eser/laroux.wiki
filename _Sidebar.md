@@ -1,4 +1,7 @@
 [Home](.)
+[FAQ](faq)
+
+Components
 * [Ajax](ajax)
 * [Anim](anim)
 * [CSS](css)
@@ -14,3 +17,4 @@
 * [Triggers](triggers)
 * [UI](ui)
 * [Vars](vars)
+* [Wrapper](wrapper)
