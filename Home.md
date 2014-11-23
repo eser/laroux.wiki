@@ -2,7 +2,7 @@
 
 ## Guides
 
-- Basic documentation
+- **Basic documentation** (you're here)
 - [Feature demonstrations](https://larukedi.github.io/laroux.js/)
 - [Frequently asked questions](https://larukedi.github.io/laroux.js/faq.html)
 - [Code snippets](https://larukedi.github.io/laroux.js/snippets.html)
