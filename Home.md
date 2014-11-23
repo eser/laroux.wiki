@@ -1,7 +1,13 @@
-# laroux.js
+[![laroux.js logo](https://larukedi.github.io/laroux.js/assets/images/logo-medium.png)](https://larukedi.github.io/laroux.js/)
 
-## Demos
-See [GitHub Page](https://larukedi.github.io/laroux.js/) for feature demonstrations, code snippets library and benchmarks.
+## Guides
+
+- Basic documentation
+- [Feature demonstrations](https://larukedi.github.io/laroux.js/)
+- [Frequently asked questions](https://larukedi.github.io/laroux.js/faq.html)
+- [Code snippets](https://larukedi.github.io/laroux.js/snippets.html)
+- [Benchmark results](https://larukedi.github.io/laroux.js/benchmarks.html)
+- [Releases and changelogs](https://github.com/larukedi/laroux.js/releases)
 
 ## Components
 * [Ajax](ajax)
