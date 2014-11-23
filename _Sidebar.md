@@ -1,6 +1,6 @@
 [Home](.)
 
-[FAQ](faq)
+[Frequently Asked Questions](faq)
 
 Components
 * [Ajax](ajax)
