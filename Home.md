@@ -25,6 +25,7 @@
 * [Triggers](triggers)
 * [UI](ui)
 * [Vars](vars)
+* [Wrapper](wrapper)
 
 ## Sample Usage
 
