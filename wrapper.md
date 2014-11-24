@@ -15,7 +15,7 @@ $l.wrapper('body')
 
 ## Chain methods with wrapper object
 
-Usage: **$l.wrapper(_selector_)**
+Usage: **$l.wrapper(_selector_).method().other().another()**
 
 ```js
 console.log($l.wrapper('body').addClass('test').hasClass('test'));
