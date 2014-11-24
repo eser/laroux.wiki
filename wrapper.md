@@ -1,7 +1,8 @@
 ## Setting a wrapper shortcut
 
 ```js
-$ = $l.wrapper;
+// for $('body')
+window.$ = $l.wrapper;
 ```
 
 ## Creating a wrapper object
