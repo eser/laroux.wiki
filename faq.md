@@ -52,3 +52,7 @@ It's basically for plug-in support.
 **4) So why isn't extend used internally?**
 
 The source code might seem modular by the physical structure but laroux.js isn't actually modular internally. It's tightly-coupled with its organs as a design choice. Due to this, each organ that stays in the controllable area assigns itself directly instead of using extend. With this method, the exact same job is done without any extra engineering, thanks to Javascript's interpretative properties.
+
+**5) Does it support Internet Explorer?**
+
+I tried to patch IE8+ to get it work with `laroux.js` and everything is OK for now. This patch is a single file (see [laroux.backward.js](https://github.com/larukedi/laroux.js/blob/master/src/laroux.backward.js)) which modifies base prototypes of browsers that doesn't support modern DOM and Javascript capabilities. Since it's a very hard task and not just for `laroux.js`'s itself, pull requests are always welcome.
