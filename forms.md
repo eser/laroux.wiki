@@ -1,3 +1,12 @@
+## Make a form asynchronous
+
+Usage: **$l.form.ajaxForm(_formobj_[, _fncfinish_, _fncbegin_])**
+
+```js
+var element = $l('#form');
+$l.form.ajaxForm(element);
+```
+
 ## Enabling/Disabling a form
 
 Usage: **$l.form.toggleFormEditing(_formobj_[, _value_])**
