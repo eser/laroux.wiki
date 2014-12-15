@@ -7,8 +7,8 @@ Usage: **new $l.stack()**
 
 ```js
 var stack = new $l.stack();
-stack.add('id', 1);
-stack.addRange({count: 15, name: 'eser'});
+stack.set('id', 1);
+stack.setRange({count: 15, name: 'eser'});
 
 // prints '["id", "count", "name"]'
 console.log(stack.keys());
