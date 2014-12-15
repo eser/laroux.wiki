@@ -6,7 +6,7 @@ $l.ajax.corsDefault = true;
 
 ## Making a GET request
 
-Usage: **$l.ajax.get(_path_, _values_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.get(_path_, _values_, _successfnc_[, _errorfnc_, _cors_])**
 
 ```js
 // url: /listUsers 
@@ -32,7 +32,7 @@ $l.ajax.get(
 
 ## Making a POST request
 
-Usage: **$l.ajax.post(_path_, _values_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.post(_path_, _values_, _successfnc_[, _errorfnc_, _cors_])**
 
 ```js
 $l.ajax.post(
@@ -46,7 +46,7 @@ $l.ajax.post(
 
 ## Making a POST request with FormData
 
-Usage: **$l.ajax.post(_path_, _values_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.post(_path_, _values_, _successfnc_[, _errorfnc_, _cors_])**
 
 ```js
 var formData = new FormData();
@@ -64,7 +64,7 @@ $l.ajax.post(
 
 ## Executing a Remote Script
 
-Usage: **$l.ajax.getScript(_path_, _values_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.getScript(_path_, _values_, _successfnc_[, _errorfnc_, _cors_])**
 
 ```js
 $l.ajax.getScript(
@@ -74,7 +74,7 @@ $l.ajax.getScript(
 
 ## JSONP
 
-Usage: **$l.ajax.getJsonP(_path_, _values_, _method_, _successfnc_, _errorfnc_)**
+Usage: **$l.ajax.getJsonP(_path_, _values_, _method_, _successfnc_[, _errorfnc_, _cors_])**
 
 ```js
 function getMemberData(data) {
