@@ -68,7 +68,7 @@ if ($l.dom.docprop('localstorage')) {
 
 ## Setting/getting element attributes
 
-Usage: **$l.dom.attr(_element, _attribute_[, _value_])**
+Usage: **$l.dom.attr(_element_, _attribute_[, _value_])**
 
 ```js
 var target = $l.id('element');
@@ -82,7 +82,7 @@ console.log($l.dom.attr(target, 'id')); // prints new-id
 
 ## Setting/getting element data
 
-Usage: **$l.dom.data(_element, _key_[, _value_])**
+Usage: **$l.dom.data(_element_, _key_[, _value_])**
 
 ```js
 var target = $l.id('element');
