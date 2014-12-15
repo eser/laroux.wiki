@@ -7,22 +7,21 @@ Usage: **$l.date.parseEpoch(_timespan_[, _limitWithWeeks_])**
 console.log($l.date.parseEpoch(5000));
 ```
 
-## Short Date
+## Human-readable Date
 
-Usage: **$l.date.getShortDateString(_date_[, _includeTime_])**
-
-```js
-// returns 'now'
-console.log($l.date.getShortDateString(new Date()));
-```
+Usage: **$l.date.getDateDiffString(_date_)**
 
 ```js
 var yesterday = new Date();
 yesterday.setDate(yesterday.getDate() - 1);
 
 // returns 'a day'
-console.log($l.date.getShortDateString(yesterday));
+console.log($l.date.getDateDiffString(yesterday));
 ```
+
+## Short Date
+
+Usage: **$l.date.getShortDateString(_date_[, _includeTime_])**
 
 ```js
 var someday = new Date(2010, 1, 1, 0, 0);
