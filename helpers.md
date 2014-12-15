@@ -32,6 +32,26 @@ serialized.remember = '1';
 console.log($l.helpers.buildFormData(serialized));
 ```
 
+## Formatting a string
+
+Usage: **$l.helpers.format(_format_, _arguments_...)**
+
+```js
+var username = 'eser';
+// prints 'name: eser'
+console.log($l.helpers.format('name: %s', username));
+```
+
+## Replacing all matches
+
+Usage: **$l.helpers.replaceAll(_text_, _dictionary_)**
+
+```js
+var dict = {'e': 'ii', 'a': 'o'};
+// prints 'loroux.js hiilpiirs'
+console.log($l.helpers.replaceAll('laroux.js helpers', dict));
+```
+
 ## Transform string into camel case
 
 Usage: **$l.helpers.camelCase(_value_)**
@@ -88,9 +108,9 @@ var arr = [1, 2, 3, 4, 5];
 console.log($l.helpers.shuffle(arr));
 ```
 
-## Merging two arrays
+## Merging arrays
 
-Usage: **$l.helpers.merge(_obj1_, _obj2_)**
+Usage: **$l.helpers.merge(_obj1_, _arguments_...)**
 
 ```js
 // prints '{id: 1, name: 'eser', count: 5}'
