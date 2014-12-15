@@ -3,36 +3,22 @@ Templates is a container which consists of external template engine such as Hoga
 
 ## Setting the template engine
 
-Usage: **$l.templates = _object_;**
+Usage: **$l.templates.engine = _engineName_;**
 
 ```js
-$l.templates.engine = Hogan;
+// available options: plain, hogan, mustache, handlebars, lodash and underscore.
+$l.templates.engine = 'hogan';
 ```
 
 ## Loading a template from DOM element
-
-Usage: **$l.templates.load(_element_[, _options_])**
-
-```js
-// let's say it's: Hello {{name}}
-var source = $l('#template-source');
-
-var template = $l.templates.load(source);
-console.log(template.render({ 'name': 'Eser' });
-```
-
-reads `#template-source`'s contents and returns the object created by template engine,
-by calling its render method, console prints: `Hello Eser`
-
-## Rendering a template from DOM element
 
 Usage: **$l.templates.apply(_element_, _model_[, _options_])**
 
 ```js
 // let's say it's: Hello {{name}}
-var source = $l('#template-source');
-
-console.log($l.templates.apply(source, { 'name': 'Eser' }));
+var source = $l.id('template-source');
+var template = $l.templates.apply(source, { 'name': 'Eser' });
+console.log(template);
 ```
 
 reads `#template-source`'s contents, applies model on template, returns generated content,
