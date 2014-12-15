@@ -1,55 +1,17 @@
-## Initialization
-
-Usage: **$l.mvc.init()**
-
-```js
-$l.ready(function() {
-    $l.mvc.init();
-});
-```
-
 ## Basic Binding
 
-Usage: **$l.mvc.bind(_app_, _model_[, _controller_])**
+Usage: **$l.mvc.init(_app_, _model_)**
 
 ```html
-<div lr-app="test">
-    {{hello}}
-
-    <span style="color: {{favoritecolor}};">{{name}}</span>
+<div id="test">
+    <span lr-bind="prop.textContent: hello"></span>
+    <span lr-bind="style.color: favoritecolor, prop.textContent: name"></span>
 </div>
 ```
 
 ```js
 $l.ready(function() {
-    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'orange' };
-
-    $l.mvc.init();
-    $l.mvc.bind('test', myModel);
-});
-```
-
-## Binding with controller
-
-Usage: **$l.mvc.bind(_app_, _model_[, _controller_])**
-
-```html
-<div lr-app="test">
-    {{hello}}
-
-    <span style="color: {{favoritecolor}};">{{name}}</span>
-</div>
-```
-
-```js
-function test($model) {
-    $model.name = $model.name.toUpperCase();
-}
-
-$l.ready(function() {
-    var myModel = { hello: 'hi', name: 'eser', favoritecolor: 'orange' };
-
-    $l.mvc.init();
-    $l.mvc.bind('test', myModel);
+    var myModel = new $l.stack({ hello: 'hi', name: 'eser', favoritecolor: 'orange' });
+    $l.mvc.init('test', myModel);
 });
 ```
