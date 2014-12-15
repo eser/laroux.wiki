@@ -11,7 +11,11 @@ Usage: **$l.mvc.init(_app_, _model_)**
 
 ```js
 $l.ready(function() {
-    var myModel = new $l.stack({ hello: 'hi', name: 'eser', favoritecolor: 'orange' });
+    var myModel = new $l.stack({
+        hello: 'hi',
+        name: 'eser',
+        favoritecolor: 'orange'
+    });
     $l.mvc.init('test', myModel);
 });
 ```
