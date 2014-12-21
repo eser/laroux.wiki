@@ -56,3 +56,7 @@ The source code might seem modular by the physical structure but laroux.js isn't
 **5) Does it support Internet Explorer?**
 
 I tried to patch IE8+ to get it work with `laroux.js` and everything is OK for now. This patch is a single file (see [laroux.backward.js](https://github.com/larukedi/laroux.js/blob/master/src/laroux.backward.js)) which modifies base prototypes of browsers that doesn't support modern DOM and Javascript capabilities. Since it's a very hard task and not just for `laroux.js`'s itself, pull requests are always welcome.
+
+**6) How versioning works?**
+
+As suggested by GitHub, laroux.js follows [semantic versioning](http://semver.org).
