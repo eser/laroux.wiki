@@ -23,18 +23,3 @@ console.log(template);
 
 reads `#template-source`'s contents, applies model on template, returns generated content,
 then prints: `Hello Eser`
-
-
-## Rendering a template into DOM tree
-
-Usage: **$l.templates.insert(_element_, _model_, _target_[, _position_, _options_])**
-
-```js
-// let's say it's: Hello {{name}}
-var source = $l('#template-source');
-var target = $l('#renderbox');
-
-$l.templates.insert(source, { 'name': 'Eser' }, target);
-```
-
-reads `#template-source`'s contents, applies model on template, then appends generated content to `#renderbox` element.
