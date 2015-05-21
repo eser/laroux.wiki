@@ -1,83 +1,33 @@
+Available storages are *local* for localStorage, *session* for sessionStorage and *cookie* for cookies.
+
 ## Setting default cookie path
 
 ```js
-$l.vars.cookiePath = '/scabbia';
+$l.vars.storages.cookie.defaultPath = '/scabbia';
 ```
 
-## Setting a cookie
+## Setting a variable
 
-Usage: **$l.vars.setCookie(_name_, _value_[, _expires_, _path_])**
+Usage: **$l.vars.set(_storage_, _name_, _value_[, _expires_, _path_])**
 
 ```js
-$l.vars.setCookie('foo', 'bar');
+$l.vars.set('local', 'foo', 'bar');
 ```
 
-## Getting a cookie
+## Getting a variable
 
-Usage: **$l.vars.getCookie(_name_[, _defaultValue_, _path_])**
+Usage: **$l.vars.get(_storage_, _name_[, _defaultValue_])**
 
 ```js
-console.log($l.vars.getCookie('foo'));
+console.log($l.vars.get('local', 'foo'));
 ```
 
 prints: `bar`
 
-## Removing a cookie
+## Removing a variable
 
-Usage: **$l.vars.removeCookie(_name_[, _path_])**
-
-```js
-$l.vars.removeCookie('foo');
-```
-
-## Setting an object to local storage
-
-Usage: **$l.vars.setLocal(_name_, _value_)**
+Usage: **$l.vars.remove(_storage_, _name_)**
 
 ```js
-$l.vars.setLocal('foo', { bar: true });
-```
-
-## Getting an object from local storage
-
-Usage: **$l.vars.getLocal(_name_[, _defaultValue_])**
-
-```js
-console.log($l.vars.getLocal('foo'));
-```
-
-prints: `{bar: true}`
-
-## Removing an object from local storage
-
-Usage: **$l.vars.removeLocal(_name_)**
-
-```js
-$l.vars.removeLocal('foo');
-```
-
-## Setting an object to session storage
-
-Usage: **$l.vars.setSession(_name_, _value_)**
-
-```js
-$l.vars.setSession('foo', { bar: true });
-```
-
-## Getting an object from session storage
-
-Usage: **$l.vars.getSession(_name_[, _defaultValue_])**
-
-```js
-console.log($l.vars.getSession('foo'));
-```
-
-prints: `{bar: true}`
-
-## Removing an object from session storage
-
-Usage: **$l.vars.removeSession(_name_)**
-
-```js
-$l.vars.removeSession('foo');
+$l.vars.remove('local', 'foo');
 ```
