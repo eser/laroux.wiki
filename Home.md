@@ -14,6 +14,7 @@
 * [Anim](anim)
 * [CSS](css)
 * [Date](date)
+* [Deferred](deferred)
 * [DOM](dom)
 * [Events](events)
 * [Forms](forms)
@@ -24,10 +25,8 @@
 * [Templates](templates)
 * [Timers](timers)
 * [Touch](touch)
-* [Triggers](triggers)
-* [UI](ui)
 * [Vars](vars)
-* [Wrapper](wrapper)
+* [When](when)
 
 ## Sample Usage
 
@@ -49,53 +48,3 @@ $l.ready(function() {
 });
 
 ```
-
-## Extension Sample
-
-```js
-
-$l.extend({
-
-    'test': function() { console.log('tested'); }
-
-});
-
-$l.test();
-
-```
-
-prints `tested`
-
-## Each
-
-Usage: **$l.each(_obj_, function(_key_, _value_) { ... })**
-
-```js
-
-$l.each(
-    {a: 1, b: 2},
-    function(i, item) { console.log(i + ' -> ' + item); }
-);
-
-```
-
-prints
-```
-a -> 1
-b -> 2
-```
-
-## Map
-
-Usage: **$l.map(_obj_, function(_value_, _key_) { ... })**
-
-```js
-
-$l.map(
-    {a: 1, b: 2, c: 3},
-    function(item, i) { if (item >= 2) { return i; } }
-);
-
-```
-
-returns `["b", "c"]`
