@@ -1,6 +1,7 @@
 ## Each
 
 Usage: **$l.each(_obj_, function(_key_, _value_)[, _testOwnProperties_])**
+
 Alternative: **$l.aeach** for objects with 'length' property
 
 ```js
@@ -21,6 +22,7 @@ b -> 2
 ## Map
 
 Usage: **$l.map(_obj_, function(_value_, _key_)[, _dontSkipReturns_, _testOwnProperties_])**
+
 Alternative: **$l.amap** for objects with 'length' property
 
 ```js
@@ -37,6 +39,7 @@ returns `["b", "c"]`
 ## Index
 
 Usage: **$l.index(_obj_, _value_[, _testOwnProperties_])**
+
 Alternative: **$l.aindex** for objects with 'length' property
 
 ```js
