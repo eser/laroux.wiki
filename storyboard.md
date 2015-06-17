@@ -2,7 +2,7 @@ Storyboard splits a chain of events into phases. It simply waits the end of regi
 
 ### Constructing a storyboard
 
-Usage: **new $l.deferred()**
+Usage: **new $l.storyboard()**
 
 ```js
 var df = new $l.deferred();
