@@ -20,7 +20,7 @@
 
  * You're in charge: `laroux.js` provides alternative methods with different trade-offs where possible, so you can tailor-code to your requirements. There's more than one way to skin a cat, and `laroux.js` assumes you know what you're doing.
 
- * Small footprint: `laroux.js` trims the fat, weighing in at only ~39KB with web extensions.
+ * Small footprint: `laroux.js` trims the fat, weighing in at only ~45KB with web extensions.
  
 **3) Is laroux.js a finished product? Is it truly 2.x?**
 
@@ -43,7 +43,7 @@ The *runtime* performance increase is due to code optimization, not physical siz
 
 **2) Why is there an `extend` method on `$l`?**
 
-It's basically for extending existing objects and basic module support for `laroux.js`'s itself.
+It's basically for extending existing functionality and basic module support for `laroux.js`'s itself.
 
 **3) So it is modular?**
 
