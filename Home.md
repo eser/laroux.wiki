@@ -9,24 +9,28 @@
 - [Benchmark results](https://larukedi.github.io/laroux.js/benchmarks.html)
 - [Releases and changelogs](https://github.com/larukedi/laroux.js/releases)
 
-## Components
+## Base Components
 * [Ajax](ajax)
-* [Anim](anim)
-* [CSS](css)
 * [Date](date)
 * [Deferred](deferred)
-* [DOM](dom)
 * [Events](events)
-* [Forms](forms)
 * [Helpers](helpers)
-* [Keys](keys)
-* [MVC](mvc)
-* [Stack](stack)
+* [Storyboard](storyboard)
 * [Templates](templates)
+* [Types](types)
 * [Timers](timers)
-* [Touch](touch)
 * [Vars](vars)
 * [When](when)
+
+## Web Components
+* [Anim](anim)
+* [CSS](css)
+* [DOM](dom)
+* [Forms](forms)
+* [Keys](keys)
+* [MVC](mvc)
+* [Routes](routes)
+* [Touch](touch)
 
 ## Sample Usage
 
