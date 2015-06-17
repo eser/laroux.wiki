@@ -5,7 +5,9 @@ Routes handles hash-based routing on browser.
 Usage: **$l.routes.add(_path_, _callback_)**
 
 ```js
-$l.routes.add('users/:name', function (name) { console.log(name); });
+$l.routes.add('users/:name', function (name) {
+  console.log(name);
+});
 ```
 
 ### Navigation to a route
@@ -21,7 +23,9 @@ $l.routes.go('users/eserozvataf');
 Usage: **$l.routes.addNamed(_name_, _path_, _callback_)**
 
 ```js
-$l.routes.addNamed('user', 'users/:name', function (name) { console.log(name); });
+$l.routes.addNamed('user', 'users/:name', function (name) {
+  console.log(name);
+});
 ```
 
 ### Navigation to a named route
